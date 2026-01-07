@@ -16,6 +16,7 @@ public class DBConnection {
         } catch (Exception ex) {
             ex.printStackTrace();
         }
+
         assert con != null;
         con.close();
     }
