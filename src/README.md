@@ -1,20 +1,20 @@
 # Java MySQL Connection Example
 
-## 📌 About
+## About
 This is a simple Java program that connects to a MySQL database using JDBC.  
 If the connection is successful, it prints:
 CONNECTION SUCCESSFUL....
 
 ---
 
-## ⚙️ Requirements
+## ️ Requirements
 - Java (JDK 8 or above)
 - MySQL installed and running
 - MySQL Connector/J (JDBC driver)
 
 ---
 
-## 🛠️ How to Run
+## ️ How to Run
 1. Create a database in MySQL:
    ```sql
    CREATE DATABASE testdb;
